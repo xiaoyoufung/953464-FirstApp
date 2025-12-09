@@ -45,15 +45,19 @@ class _MyHomePageState extends State<MyHomePage> {
         child: Column(
           children: [
             Text(
-              "Change Calculation",
+              "Calculate",
               style: TextStyle(
                 fontFamily: "Sueakrong",
                 fontStyle: FontStyle.italic,
                 fontWeight: FontWeight.bold,
                 color: Colors.blue,
-                backgroundColor: Colors.pink
+                backgroundColor: Colors.pink,
+                fontSize: 20
               ),
             ),
+            SizedBox(height: 20),
+            Image.asset('assets/food.jpg', height: 200,),
+            SizedBox(height: 20),
             priceTextField(),
             amountTextField(),
             calculateButton(),
