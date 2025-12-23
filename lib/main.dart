@@ -1,3 +1,4 @@
+import 'package:firstapp/pages/home.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -10,9 +11,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Calculate Change',
+      title: "Computer's Today",
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: const MyHomePage(title: 'Calculate Change'),
+      home: const HomePage(),
     );
   }
 }
