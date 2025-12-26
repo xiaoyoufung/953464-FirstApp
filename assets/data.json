@@ -1,0 +1,20 @@
+[
+  {
+    "title": "What is a computer?",
+    "subtitle": "Computer is a things to calculate and do any other works",
+    "image_url": "https://cdn.pixabay.com/photo/2016/03/26/13/09/cup-of-coffee-1280537_1280.jpg",
+    "detail": "A computer is an electronic device that processes data according to instructions provided by software programs. It takes input (data), processes it using a central processing unit (CPU), stores information, and produces output (results) to perform various tasks."
+  },
+  {
+    "title": "What is Flutter?",
+    "subtitle": "Flutter is a tool to create a mobile application",
+    "image_url": "https://cdn.pixabay.com/photo/2019/06/06/14/32/water-slide-4256112_1280.jpg",
+    "detail": ""
+  },
+  {
+    "title": "What is Dart?",
+    "subtitle": "Dart is the language used in Flutter",
+    "image_url": "https://cdn.pixabay.com/photo/2018/02/05/23/05/plant-3133501_1280.jpg",
+    "detail": ""
+  }
+]
